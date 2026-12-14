@@ -1,5 +1,11 @@
 [
   {
+    "tag": "Switch / CFW",
+    "title": "Atmosphère 1.12.3",
+    "link": "https://github.com/Atmosphere-NX/Atmosphere/releases/tag/1.12.3",
+    "date": "2026-12-13T20:45:25.000Z"
+  },
+  {
     "tag": "Switch / Hekate",
     "title": "hekate v6.5.6 & Nyx v1.9.5",
     "link": "https://github.com/CTCaer/hekate/releases/tag/v6.5.6",
@@ -10,12 +16,6 @@
     "title": "MissionControl 0.16.2",
     "link": "https://github.com/ndeadly/MissionControl/releases/tag/v0.16.2",
     "date": "2026-12-11T10:43:43.000Z"
-  },
-  {
-    "tag": "Switch / CFW",
-    "title": "Atmosphère 1.12.3",
-    "link": "https://github.com/Atmosphere-NX/Atmosphere/releases/tag/1.12.3",
-    "date": "2026-12-11T02:54:15.000Z"
   },
   {
     "tag": "Wii / CleanRip",
